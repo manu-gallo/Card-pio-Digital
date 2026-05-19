@@ -1,0 +1,40 @@
+.card-produto {
+    width: 320px;
+    height: auto;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    background-color: antiquewhite;
+}
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}   
+button {
+    background-color: #ffa4a4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+span{
+    display: block;
+    margin-bottom: 15px;
+}
+.card-promocao {
+    width: 320px;
+    height: auto;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    background-color: antiquewhite;
+}
